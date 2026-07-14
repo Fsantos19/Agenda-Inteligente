@@ -1,0 +1,13 @@
+# Arquivos do PyInstaller e Executáveis
+build/
+dist/
+*.spec
+*.exe
+
+# Banco de dados local (para não apagar seu progresso atual se baixar em outra máquina)
+*.db
+
+# Arquivos do VS Code e Python
+.vscode/
+__pycache__/
+*.pyc
